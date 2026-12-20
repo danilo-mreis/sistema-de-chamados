@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema de Chamados — Suporte Técnico</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🎫 Sistema de Chamados</h1>
+  <p>Controle de atendimentos de suporte técnico</p>
+</header>
+
+<main>
+  <section class="resumo">
+    <div class="cartao"><strong id="total">0</strong><span>Total</span></div>
+    <div class="cartao aberto"><strong id="qtd-aberto">0</strong><span>Abertos</span></div>
+    <div class="cartao atendimento"><strong id="qtd-atendimento">0</strong><span>Em atendimento</span></div>
+    <div class="cartao resolvido"><strong id="qtd-resolvido">0</strong><span>Resolvidos</span></div>
+  </section>
+
+  <section class="painel">
+    <h2>Novo chamado</h2>
+    <form id="form-chamado">
+      <input id="solicitante" placeholder="Nome de quem pediu ajuda" required>
+      <input id="assunto" placeholder="Assunto (ex.: impressora não imprime)" required>
+      <select id="prioridade">
+        <option value="Baixa">Prioridade baixa</option>
+        <option value="Média" selected>Prioridade média</option>
+        <option value="Alta">Prioridade alta</option>
+      </select>
+      <button type="submit">Abrir chamado</button>
+    </form>
+  </section>
+
+  <section class="painel">
+    <div class="linha-busca">
+      <h2>Chamados</h2>
+      <input id="busca" placeholder="Buscar por nome ou assunto...">
+      <select id="filtro">
+        <option value="">Todos os status</option>
+        <option>Aberto</option>
+        <option>Em atendimento</option>
+        <option>Resolvido</option>
+      </select>
+    </div>
+    <ul id="lista"></ul>
+    <p id="vazio" class="vazio">Nenhum chamado por aqui.</p>
+  </section>
+</main>
+
+<footer>Feito por Danilo Machado Reis — Auxiliar de TI | Suporte Técnico</footer>
+<script src="app.js"></script>
+</body>
+</html>
